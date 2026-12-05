@@ -57,6 +57,7 @@ char BuscaUltimoValor(cel *cabeca){
 	}
 	return atual->valor;
 }
+
 int main()
 {
 	int n;
