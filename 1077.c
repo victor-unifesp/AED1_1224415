@@ -74,7 +74,7 @@ int main()
                 continue;
             }
 			if(c == '+' || c == '-' || c == '*' || c == '/' || c == '^') {
-                while (cabeca->prox != NULL && peso(cabeca->prox->valor) >= peso(c)) {
+                while (cabeca->prox != NULL && ((c != '^' && peso(cabeca->prox->valor) >= peso(c)) || (c == '^' && peso(cabeca->prox->valor) > peso(c)))) {
                     Desempilha(cabeca);
                 }
                 Inserecomeco(cabeca, c);
@@ -102,4 +102,5 @@ int main()
         }
         printf("\n"); 
 	}
+	return 0;
 }
